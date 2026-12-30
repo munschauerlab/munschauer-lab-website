@@ -2,7 +2,7 @@
 name: Yuanjie Wei
 image: images/members/Wei_Yuanjie.jpg
 role: phd
-former: true # hidden from team page
+former: true # listed under former lab members
 aliases:
   - Y. Wei
   - Y Wei

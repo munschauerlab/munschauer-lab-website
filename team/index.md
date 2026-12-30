@@ -20,3 +20,9 @@ Our research group investigates host and pathogen RNA-protein interactions in an
 {% include list.html data="members" component="portrait" filters="role: ta, former: " %}
 
 {% include list.html data="members" component="portrait" filters="role: member, former: " %}
+
+{% include section.html %}
+
+## Former Lab Members
+
+{% include list.html data="members" component="portrait" filters="former: true" %}

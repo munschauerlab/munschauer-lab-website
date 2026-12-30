@@ -2,7 +2,7 @@
 name: Simone Werner
 image: images/members/Werner_Simone.jpg
 role: ta
-former: true # hidden from team page
+former: true # listed under former lab members
 aliases:
   - S. Werner
   - S Werner
