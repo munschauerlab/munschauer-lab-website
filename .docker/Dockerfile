@@ -1,5 +1,5 @@
 # start with official ruby docker image as base
-FROM ruby:3.1.2
+FROM ruby:3.4
 
 # set working directory within container
 WORKDIR /usr/src/app
@@ -11,6 +11,9 @@ COPY Gemfile Gemfile.lock _cite/requirements.txt ./
 RUN VERSION=$(grep -A 1 'BUNDLED WITH' Gemfile.lock | tail -n 1 | xargs); \
     gem install bundler --version ${VERSION} && \
     bundle _${VERSION}_ install
+
+# newer debian base images block system-wide pip installs by default
+ENV PIP_BREAK_SYSTEM_PACKAGES=1
 
 # install python
 RUN apt update && apt install -y python3 python3-pip
