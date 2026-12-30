@@ -2,6 +2,7 @@
 name: Lina M. Günter
 image: images/members/Guenter_Lina.jpg
 role: phd
+former: true # hidden from team page
 aliases:
   - L. Günter
   - L Günter

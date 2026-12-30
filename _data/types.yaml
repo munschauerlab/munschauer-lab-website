@@ -18,6 +18,9 @@ ta:
   # icon: fa-solid fa-user-graduate
   description: Sr. Technical Assistant
 
+member:
+  description: Team Member
+
 undergrad:
   # icon: fa-solid fa-user-graduate
   description: Undergraduate Student

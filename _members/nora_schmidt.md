@@ -2,6 +2,7 @@
 name: Nora Schmidt
 image: images/members/Schmidt_Nora.jpg
 role: postdoc
+former: true # hidden from team page
 aliases:
   - N. Schmidt
   - N Schmidt

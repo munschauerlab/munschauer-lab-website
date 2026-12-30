@@ -2,6 +2,7 @@
 name: Sebastian Zielinski
 image: images/members/Zielinski_Sebastian.jpg
 role: phd
+former: true # hidden from team page
 aliases:
   - S. Zielinski
   - S Zielinski
