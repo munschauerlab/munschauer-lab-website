@@ -7,4 +7,4 @@ aliases:
   - M Kudla
 ---
 
-Madita Kudla is a PhD in the Munschauer lab.
+Madita Kudla is a PhD student in the Munschauer lab.
