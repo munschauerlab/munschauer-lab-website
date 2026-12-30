@@ -1,8 +1,8 @@
 ---
 name: Sebastian Zielinski
 image: images/members/Zielinski_Sebastian.jpg
-role: phd
 former: true # listed under former lab members
+order: 5
 aliases:
   - S. Zielinski
   - S Zielinski

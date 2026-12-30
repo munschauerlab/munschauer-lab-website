@@ -42,6 +42,7 @@ defaults:
 collections:
   # generate page for each member
   members:
+    sort_by: order
     output: true
   # generate page for each post
   posts:

@@ -1,8 +1,8 @@
 ---
 name: Simone Werner
 image: images/members/Werner_Simone.jpg
-role: ta
 former: true # listed under former lab members
+order: 6
 aliases:
   - S. Werner
   - S Werner

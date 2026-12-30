@@ -1,7 +1,7 @@
 ---
 name: Jens Aydin
 image: images/members/Aydin_Jens.jpg
-role: phd
+order: 3
 former: true # listed under former lab members
 aliases:
   - J. Aydin

@@ -1,7 +1,7 @@
 ---
 name: Nora Schmidt
 image: images/members/Schmidt_Nora.jpg
-role: postdoc
+order: 1
 former: true # listed under former lab members
 aliases:
   - N. Schmidt

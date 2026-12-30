@@ -2,6 +2,7 @@
 name: Mathias Munschauer
 image: images/members/Munschauer_Mathias.jpg
 role: pi
+order: 1
 aliases:
   - M. Munschauer
   - M Munschauer

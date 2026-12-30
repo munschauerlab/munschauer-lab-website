@@ -1,8 +1,8 @@
 ---
 name: Yuanjie Wei
 image: images/members/Wei_Yuanjie.jpg
-role: phd
 former: true # listed under former lab members
+order: 4
 aliases:
   - Y. Wei
   - Y Wei

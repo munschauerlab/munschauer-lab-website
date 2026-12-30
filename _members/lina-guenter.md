@@ -2,7 +2,7 @@
 name: Lina M. Günter
 image: images/members/Guenter_Lina.jpg
 role: phd
-former: true # listed under former lab members
+order: 1
 aliases:
   - L. Günter
   - L Günter

@@ -2,6 +2,7 @@
 name: Alexander Gabel
 image: images/members/Gabel_Alexander.jpg
 role: postdoc
+order: 2
 aliases:
   - A. Gabel
   - A Gabel

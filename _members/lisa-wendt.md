@@ -2,6 +2,7 @@
 name: Lisa Wendt
 image: images/members/Wendt_Lisa.jpg
 role: postdoc
+order: 4
 aliases:
   - L. Wendt
   - L Wendt

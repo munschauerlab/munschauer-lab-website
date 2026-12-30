@@ -2,6 +2,7 @@
 name: Ameya Sinha
 image: images/members/Sinha_Ameya.jpg
 role: postdoc
+order: 3
 aliases:
   - A. Sinha
   - A Sinha
