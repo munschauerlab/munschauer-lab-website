@@ -1,10 +1,10 @@
 ---
 name: Barbara Gravel
 image: images/fallback.svg # no photo available yet
-role: member # change to postdoc, phd or ta
+role: postdoc
 aliases:
   - B. Gravel
   - B Gravel
 ---
 
-Barbara Gravel is a member of the Munschauer lab.
+Barbara Gravel is a postdoctoral researcher in the Munschauer lab.
